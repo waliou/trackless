@@ -1,0 +1,6 @@
+{"name":"utm_any","pattern":"([?&])utm_[^=&]+=[^&]*","flags":"i"}
+{"name":"fbclid","pattern":"([?&])fbclid=[^&]*","flags":"i"}
+{"name":"gclid","pattern":"([?&])gclid=[^&]*","flags":"i"}
+{"name":"msclkid","pattern":"([?&])msclkid=[^&]*","flags":"i"}
+{"name":"threads-share","pattern":"([?&])xmt=[^&]*","flags":"i"}
+
