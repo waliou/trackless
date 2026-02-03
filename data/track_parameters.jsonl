@@ -1,0 +1,4 @@
+{"name": "fbclid", "description": "Facebook click ID"}
+{"name": "gclid", "description": "Google click ID"}
+{"name": "msclkid", "description": "Microsoft click ID"}
+{"name": "xmt", "description": "Threads/Meta share parameter"}
